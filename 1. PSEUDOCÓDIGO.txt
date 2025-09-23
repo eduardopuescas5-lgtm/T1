@@ -1,0 +1,106 @@
+1. Inicio  
+
+2. # Declaramos variables  
+    Edad Como Entero  
+    Riesgo Como Texto  
+    Tiempo Como Entero  
+    Sueldo Como Decimal  
+    TienePropiedad Como Texto  
+    ValorPropiedad Como Decimal  
+
+3. Escribir "Ingrese la edad del cliente:"  
+4. Leer Edad  
+
+5. Evaluar Edad:
+
+6. En caso Edad >= 18 y Edad <= 25  
+           Riesgo = "Alto"
+
+7. En caso Edad >= 26 y Edad <= 35  
+           Riesgo = "Moderado Alto"
+
+8. En caso Edad >= 36 y Edad <= 50  
+           Riesgo = "Moderado Medio"
+
+9. En caso Edad >= 51 y Edad <= 65  
+           Riesgo = "Bajo"
+
+10. En caso Edad >= 66  
+           Riesgo = "Precaución"
+
+    Por Defecto  
+11. Riesgo = ""  
+
+Fin Evaluar Edad  
+
+12. Evaluar Riesgo:
+
+13. En caso "Alto":
+           Escribir "Ingrese tiempo laborando (años):"
+           Leer Tiempo
+           Escribir "Ingrese sueldo:"
+           Leer Sueldo
+           Si Sueldo > 1500 y Tiempo > 1 Entonces
+                Escribir "Otorgar tarjeta de crédito con límite del 75% del sueldo"
+           Sino
+                Escribir "No se otorga nada"
+           FinSi
+
+14. En caso "Moderado Alto":
+           Escribir "Ingrese tiempo laborando (años):"
+           Leer Tiempo
+           Escribir "Ingrese sueldo:"
+           Leer Sueldo
+           Si Sueldo >= 1200 y Sueldo <= 4000 y Tiempo > 2 Entonces
+                Escribir "Otorgar tarjeta de crédito con límite del 80% del sueldo"
+           Sino
+                Escribir "No se otorga nada"
+           FinSi
+
+15. En caso "Moderado Medio":
+           Escribir "Ingrese sueldo:"
+           Leer Sueldo
+           Si Sueldo > 4500 Entonces
+                Escribir "Otorgar tarjeta de crédito de 15,000"
+           Sino Si Sueldo >= 5000 y Sueldo <= 6000 Entonces
+                Escribir "Otorgar préstamo de 10,000"
+           Sino Si Sueldo > 6000 y Sueldo <= 8000 Entonces
+                Escribir "Otorgar préstamo de 15,000"
+           Sino
+                Escribir "No se otorga nada"
+           FinSi
+
+16. En caso "Bajo":
+           Escribir "Ingrese tiempo laborando (años):"
+           Leer Tiempo
+           Escribir "Ingrese sueldo:"
+           Leer Sueldo
+           Si Sueldo > 2500 y Tiempo > 10 Entonces
+                Si Sueldo >= 18000 Entonces
+                     Escribir "Otorgar tarjeta de crédito de 18,000"
+                Sino
+                     Escribir "Otorgar préstamo de 50,000"
+                FinSi
+           Sino Si Sueldo > 40000 Entonces
+                Escribir "Otorgar préstamo de 50,000"
+           Sino
+                Escribir "Otorgar préstamo de 10,000"
+           FinSi
+
+17. En caso "Precaución":
+           Escribir "¿Tiene propiedad? (SI/NO):"
+           Leer TienePropiedad
+           Si TienePropiedad = "SI" Entonces
+                Escribir "Ingrese valor de la propiedad:"
+                Leer ValorPropiedad
+                Escribir "Otorgar préstamo del 30% del valor de la propiedad"
+           Sino
+                Escribir "No se otorga nada"
+           FinSi
+
+    Por Defecto  
+18. Escribir "Riesgo no válido"
+
+Fin Evaluar Riesgo  
+
+19. FinAlgoritmo

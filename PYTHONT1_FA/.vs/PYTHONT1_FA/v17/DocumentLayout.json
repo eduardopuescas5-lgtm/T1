@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\UPN\\Desktop\\T1\\PYTHONT1_FA\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{034B8325-26AA-4B18-8E19-D16CE3D5BBF9}|PYTHONT1_FA.pyproj|C:\\Users\\UPN\\Desktop\\T1\\PYTHONT1_FA\\PYTHONT1_FA.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{034B8325-26AA-4B18-8E19-D16CE3D5BBF9}|PYTHONT1_FA.pyproj|solutionrelative:PYTHONT1_FA.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PYTHONT1_FA.py",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\T1\\PYTHONT1_FA\\PYTHONT1_FA.py",
+              "RelativeDocumentMoniker": "PYTHONT1_FA.py",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\T1\\PYTHONT1_FA\\PYTHONT1_FA.py",
+              "RelativeToolTip": "PYTHONT1_FA.py",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2025-09-23T17:42:37.587Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
